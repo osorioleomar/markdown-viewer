@@ -11,7 +11,7 @@
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "next": "^14.2.5",
+    "next": "14.2.35",
     "react-markdown": "^9.0.1",
     "remark-gfm": "^4.0.0",
     "remark-smartypants": "^3.0.2",
@@ -33,4 +33,3 @@
     "eslint-config-next": "^14.2.5"
   }
 }
-
